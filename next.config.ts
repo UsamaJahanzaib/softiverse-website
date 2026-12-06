@@ -2,8 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  outputFileTracingExcludes: {
+    "*": ["node_modules/prettier", "node_modules/prettier/**"],
+  },
   turbopack: {
     rules: {
       "*.css": {
